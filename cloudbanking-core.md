@@ -45,7 +45,7 @@ cloudbanking-core       | INFO 2021-01-08 15:34:16.267: 172.18.0.1:59860 "GET /a
 
 
 
-#### /api/users GET (id param)
+#### GET /api/users/{id}
 
 ##### Client Side
 
@@ -72,7 +72,7 @@ cloudbanking-core       | INFO 2021-01-08 15:43:01.652: 172.18.0.1:59868 "GET /a
 
 
 
-#### /api/users PUT
+#### PUT /api/users/{id}
 
 *Postman Request-Response*
 
@@ -101,7 +101,7 @@ cloudbanking-core       | Searching user id in system: 507f1f77bcf86cd799439011
 
 
 
-#### /api/users DELETE
+#### DELETE /api/users/{id}
 
 *Postman Request-Response*
 
