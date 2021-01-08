@@ -1,5 +1,4 @@
-# cloudbanking-account
-
+# Core Microservice: Accounts
 
 ### POST /account
 
