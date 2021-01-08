@@ -22,7 +22,7 @@ cloudbanking-card       | DEBUG   200 OK {"content-type": @["application/json"]}
 ***
 
 
-### GET /cards/<id>
+### GET /cards/{id}
 
 *Postman Request-Response*
 
@@ -42,7 +42,7 @@ cloudbanking-card       | INFO Card founded
 ***
 
 
-### DELETE /cards/<id>
+### DELETE /cards/{id}
 
 *Postman Request-Response*
 ![2](https://user-images.githubusercontent.com/14912971/104049516-5deb6280-51e5-11eb-85f4-ba642617424a.png)
