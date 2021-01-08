@@ -2,10 +2,13 @@
 
 #### GET (no params)
 
+##### Client Side
 *Postman Request-Response*
 
 ![0](https://user-images.githubusercontent.com/14912971/104033519-e8c16280-51cf-11eb-989d-40398d7f28da.png)
 
+
+##### Server Side
 *Console log*
 
 ```bash
