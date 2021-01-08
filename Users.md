@@ -1,4 +1,4 @@
-# /api/users
+# **/api/users**
 
 ### GET (no params)
 
