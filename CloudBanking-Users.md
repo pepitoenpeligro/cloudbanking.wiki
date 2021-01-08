@@ -36,6 +36,21 @@ cloudbanking-core       | INFO 2021-01-08 15:39:48.845: 172.18.0.1:59864 "POST /
 
 ![1](https://user-images.githubusercontent.com/14912971/104033758-3f2ea100-51d0-11eb-830a-537e3d746c17.png)
 
+*Curl Request*
+
+```bash
+curl --location --request POST '127.0.0.1:3030/api/users' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "id": "507f1f77bcf86cd799439011",
+    "email": "j.cordoba@ostfalia.de",
+    "created_at": "2020-07-08T22:18:00",
+    "bank_accounts": {},
+    "bank_cards": {},
+    "bank_funds": {} 
+}'
+```
+
 
 ##### Server Side
 
@@ -58,6 +73,13 @@ cloudbanking-core       | INFO 2021-01-08 15:34:16.267: 172.18.0.1:59860 "GET /a
 *Postman Request-Response*
 
 ![2](https://user-images.githubusercontent.com/14912971/104034010-9b91c080-51d0-11eb-9135-6ab572d45632.png)
+
+*Curl Request*
+
+```bash
+curl --location --request GET '127.0.0.1:3030/api/users/507f1f77bcf86cd799439011'
+```
+
 
 ##### Server Side
 
@@ -83,6 +105,22 @@ cloudbanking-core       | INFO 2021-01-08 15:43:01.652: 172.18.0.1:59868 "GET /a
 *Postman Request-Response*
 
 ![3](https://user-images.githubusercontent.com/14912971/104034349-10fd9100-51d1-11eb-9149-beb0e3715ba0.png)
+
+*Curl Request*
+
+
+```bash
+curl --location --request PUT '127.0.0.1:3030/api/users/507f1f77bcf86cd799439011' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "id": "507f1f77bcf86cd799439011",
+    "email": "JOSE@ostfalia.de",
+    "created_at": "2020-07-08T22:18:00",
+    "bank_accounts": {},
+    "bank_cards": {},
+    "bank_funds": {} 
+}'
+```
 
 ##### Server Side
 
@@ -113,6 +151,12 @@ cloudbanking-core       | Searching user id in system: 507f1f77bcf86cd799439011
 
 ![4](https://user-images.githubusercontent.com/14912971/104034458-2f638c80-51d1-11eb-81ab-daead905c7b8.png)
 
+
+*Curl Request*
+
+```bash
+curl --location --request DELETE '127.0.0.1:3030/api/users/507f1f77bcf86cd799439011'
+```
 
 
 ##### Server Side
