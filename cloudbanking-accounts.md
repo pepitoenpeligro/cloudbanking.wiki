@@ -1,7 +1,11 @@
+# cloudbanking-account
+
+
+##### POST /account
+
 *Postman Request-Response*
 
 ![0](https://user-images.githubusercontent.com/14912971/104048475-8a05e400-51e3-11eb-9c53-06902dac0190.png)
-
 
 
 ##### Server Side
