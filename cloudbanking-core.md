@@ -47,6 +47,21 @@ cloudbanking-core       | INFO 2021-01-08 15:34:16.267: 172.18.0.1:59860 "GET /a
 
 #### /api/users GET (id param)
 
+##### Client Side
+
+*Postman Request-Response*
+
+![2](https://user-images.githubusercontent.com/14912971/104034010-9b91c080-51d0-11eb-9135-6ab572d45632.png)
+
+##### Server Side
+
+```bash
+cloudbanking-core       | INFO 2021-01-08 15:43:01.651: [Middleware CheckIdUserService] /api/users/507f1f77bcf86cd799439011
+cloudbanking-core       | INFO 2021-01-08 15:43:01.652:  [2] valid id
+cloudbanking-core       | INFO 2021-01-08 15:43:01.652: Received request from uri: /api/users/507f1f77bcf86cd799439011
+cloudbanking-core       | INFO 2021-01-08 15:43:01.652: Id to search 507f1f77bcf86cd799439011
+cloudbanking-core       | INFO 2021-01-08 15:43:01.652: 172.18.0.1:59868 "GET /api/users/507f1f77bcf86cd799439011 HTTP/1.1" 200 151 "-" "PostmanRuntime/7.26.8" 0.001251
+```
 
 
 ***
