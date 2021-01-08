@@ -8,6 +8,12 @@
 ![0](https://user-images.githubusercontent.com/14912971/104033519-e8c16280-51cf-11eb-989d-40398d7f28da.png)
 
 
+*Curl Request*
+
+```bash
+curl --location --request GET '127.0.0.1:3030/api/users'
+```
+
 ##### Server Side
 *Console log*
 
