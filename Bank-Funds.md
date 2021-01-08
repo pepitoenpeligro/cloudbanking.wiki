@@ -7,6 +7,20 @@
 
 ![0](https://user-images.githubusercontent.com/14912971/104051115-e5d26c00-51e7-11eb-9996-0bd8cedb794f.png)
 
+*Curl Request*
+
+
+```bash
+curl --location --request POST 'http://localhost:3033/funds' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "id" : 10,
+    "amount": 544.4,
+    "dateStart": "toady",
+    "dateEnd": "tomorrow",
+    "status": true
+}'
+```
 
 
 ##### Server Side
@@ -45,7 +59,11 @@ cloudbanking-funds      | }
 
 ![1](https://user-images.githubusercontent.com/14912971/104051475-75781a80-51e8-11eb-88ff-f490687ef775.png)
 
+*Curl Request*
 
+```bash
+curl --location --request GET 'http://localhost:3033/funds'
+```
 
 
 ##### Server Side
@@ -81,7 +99,11 @@ cloudbanking-funds      | }
 
 ![2](https://user-images.githubusercontent.com/14912971/104051562-9e001480-51e8-11eb-9007-5b51c1ee8ad0.png)
 
+*Curl Request*
 
+```bash
+curl --location --request DELETE 'http://localhost:3033/funds/10'
+```
 
 
 
