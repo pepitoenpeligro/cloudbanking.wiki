@@ -1,12 +1,12 @@
-# **/api/users**
+# /api/users
 
-### GET (no params)
-
-
-### GET (id param)
+#### GET (no params)
 
 
-### POST
+#### GET (id param)
 
 
-### DELETE
+#### POST
+
+
+#### DELETE
