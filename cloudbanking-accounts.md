@@ -21,7 +21,7 @@ cloudbanking-account    | INFO 2021-01-08 17:57:53.276: Bank account added succe
 
 
 
-### GET /account/<id>
+### GET /account/{id}
 
 
 ![1](https://user-images.githubusercontent.com/14912971/104048700-fbde2d80-51e3-11eb-9877-d73faaa5336d.png)
@@ -41,7 +41,7 @@ cloudbanking-account    | ok
 
 
 
-### DELETE /account/<id>
+### DELETE /account/{id}
 
 
 ![2](https://user-images.githubusercontent.com/14912971/104048763-16b0a200-51e4-11eb-8e7c-7e18436d9903.png)
