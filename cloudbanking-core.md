@@ -1,6 +1,6 @@
-# /api/users
+# Users Microservice: cloudbanking-core
 
-#### GET (no params)
+#### /api/users GET (no params) 
 
 ##### Client Side
 *Postman Request-Response*
@@ -20,7 +20,7 @@ cloudbanking-core       | INFO 2021-01-08 15:39:48.845: 172.18.0.1:59864 "POST /
 
 
 
-#### POST
+#### /api/users POST
 
 ##### Client Side
 
@@ -39,7 +39,7 @@ cloudbanking-core       | INFO 2021-01-08 15:34:16.267: 172.18.0.1:59860 "GET /a
 
 
 
-#### GET (id param)
+#### /api/users GET (id param)
 
 
-#### DELETE
+#### /api/users DELETE
