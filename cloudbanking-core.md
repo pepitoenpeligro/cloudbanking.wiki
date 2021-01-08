@@ -105,9 +105,18 @@ cloudbanking-core       | Searching user id in system: 507f1f77bcf86cd799439011
 
 *Postman Request-Response*
 
+![4](https://user-images.githubusercontent.com/14912971/104034458-2f638c80-51d1-11eb-81ab-daead905c7b8.png)
+
 
 
 ##### Server Side
 
 ```bash
+cloudbanking-core       | Searching user id in system: 507f1f77bcf86cd799439011
+cloudbanking-core       | INFO 2021-01-08 15:47:16.808: [Middleware CheckIdUserService] /api/users/507f1f77bcf86cd799439011
+cloudbanking-core       | INFO 2021-01-08 15:47:16.808:  [2] valid id
+cloudbanking-core       | INFO 2021-01-08 15:47:16.808: Received request from uri: /api/users/507f1f77bcf86cd799439011
+cloudbanking-core       | INFO 2021-01-08 15:47:16.809: id is in system
+cloudbanking-core       | INFO 2021-01-08 15:47:16.809: user 507f1f77bcf86cd799439011 erased sucessfully
+cloudbanking-core       | INFO 2021-01-08 15:47:16.809: 172.18.0.1:59876 "DELETE /api/users/507f1f77bcf86cd799439011 HTTP/1.1" 200 22 "-" "PostmanRuntime/7.26.8" 0.000672
 ```
